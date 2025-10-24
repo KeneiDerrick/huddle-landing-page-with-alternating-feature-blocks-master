@@ -1,0 +1,106 @@
+.nav {
+    padding: 20px;
+}
+
+.nav button {
+    padding: 3px;
+    float: right;
+}
+.community {
+    display: inline-block;
+    gap: 20px;
+}
+header {
+    padding: 20px;
+}
+.features img{
+    display: flex;
+}
+.hero {
+    display: flex;
+}
+.grow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 1300px;
+    margin: 0 auto;
+    border: 10px solid white;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+}
+.conversations {
+    display: flex;
+    width: 1300px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+}
+.conversations > div{
+    flex: 1;
+}
+.users-section {
+    display: flex;
+    width: 1300px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.1);
+}
+.users-section > div{
+    flex: 1;
+}
+.grow > div{
+    flex: 1;
+}
+.cta {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    align-items: center;
+    width: 1300px;
+    margin: 0 auto;
+    padding: 10px;
+    justify-content: center;
+    box-shadow:  1px 1px 10px rgba(0, 0, 0, 0.1);
+}
+.cta button{
+    margin: 0 auto;
+    align-items: center;
+}
+.footer-brand{
+    display: table-column-group;
+    gap: 10px; 
+    flex-direction: column;
+}
+.footer1 {
+    justify-content: center;
+    margin: 0 auto;
+    width: 300px;
+}
+.foo{
+    display: inline-block;
+    justify-content: space-between;
+}
+.container cta-box{
+     justify-content: center;
+    margin: 0 auto;
+    width: 300px;
+}
+.final{
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 300px;
+}
+@media (min-width: 768px) {
+    .nav {
+    padding: 20px;
+}
+.hero {
+    display: flex;
+}
+}
